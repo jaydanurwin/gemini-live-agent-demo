@@ -126,7 +126,7 @@ async function main() {
 
         if (message.type === 'contentUpdateText') {
           if (session) {
-            session.sendClientContent({turns: message.text, turnComplete: true});
+            session.sendRealtimeInput({text: message.text});
           }
         } else if (message.type === 'realtimeInput') {
           if (session) {
